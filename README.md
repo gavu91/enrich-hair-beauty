@@ -1,1 +1,1 @@
-# enrich-hair-beauty
+# Enrich Hair & Beauty
